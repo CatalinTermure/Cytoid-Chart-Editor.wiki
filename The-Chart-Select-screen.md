@@ -14,3 +14,5 @@ If you want to edit an already existing level, click on the item with no icon on
 
 ### Loading and creating charts
 After selecting a level, all the charts of the level will be loaded in the charts section, including an option to create a new chart, simply select whichever you wish and press OK. This will take some time(~2-5 seconds depending on the music file length) as the music is loaded and decompressed into memory.
+
+Also, whenever you create a chart, it's name will always be initialized with PLACEHOLDER.json, please change the name manually from a file manager and edit it in the level.json, this will be implemented in-app later.
