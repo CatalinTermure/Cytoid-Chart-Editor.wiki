@@ -17,7 +17,7 @@ On either side of the play area, you will find 8 buttons that let you add or mov
 * Adding Drag head notes or Drag childs, if there is already a Drag note or child selected, it will create a child that links to the highlighted note. Drag childs cannot be added before their parents.
 * Adding CDrag head notes or CDrag childs, if there is already a CDrag note or child selected, it will create a child that links to the highlighted note. CDrag childs cannot be added before their parents.
 * Adding Flick notes.
-* Moving notes. While this is selected, you can move notes by dragging them.
+* Moving notes. While this is selected, you can move notes by dragging them. If you drag them on the left or right of the screen, outside the play field, they will be deleted.
 * Adding scanline/BPM notes. These notes are used to change the tempo(BPM) of the chart to match the song. Simply add this and fill in the second row with the BPM of the song. The first row is for the music offset, this only works on the first scanline note of the song and sets the music_offset property of the chart to the specified value.
 
 ### Navigation buttons
