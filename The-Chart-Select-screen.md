@@ -1,0 +1,16 @@
+# Selecting charts
+
+https://imgur.com/lDlpgky
+
+### The Editor folder
+By default, the editor folder will be in your device's appdata folder, it's up to you to navigate to whichever folder you want to use for the editor and once you do, press the "Set current folder as editor folder" button, this will save it as the default even upon exiting the app.
+
+### Loading and creating levels
+Once you press the "Set current folder as editor folder" button, all the music files and level.json files in the current folder and any of the folders directly inside the current folder will be displayed in the levels section. Here there are 2 types of items: music files and level files.
+
+If you want to create a level from an already existing music file, press on the item with a music icon on the left and it will create the level in memory, **it will not create the level file unless you edit the level options**.
+
+If you want to edit an already existing level, click on the item with no icon on the left that shows the id of the level.
+
+### Loading and creating charts
+After selecting a level, all the charts of the level will be loaded in the charts section, including an option to create a new chart, simply select whichever you wish and press OK. This will take some time(~2-5 seconds depending on the music file length) as the music is loaded and decompressed into memory.
