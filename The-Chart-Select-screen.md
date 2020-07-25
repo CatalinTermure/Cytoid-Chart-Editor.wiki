@@ -8,7 +8,7 @@ By default, the editor folder will be in your device's appdata folder, it's up t
 ### Loading and creating levels
 Once you press the "Set current folder as editor folder" button, all the music files and level.json files in the current folder and any of the folders directly inside the current folder will be displayed in the levels section. Here there are 2 types of items: music files and level files.
 
-If you want to create a level from an already existing music file, press on the item with a music icon on the left and it will create the level in memory, **it will not create the level file unless you edit the level options**. **MAKE SURE THE MUSIC FILE DOES NOT HAVE SPECIAL CHARACTERS**
+If you want to create a level from an already existing music file, press on the item with a music icon on the left and it will create the level in memory, **it will not create the level file unless you edit the level options**. **MAKE SURE THE MUSIC FILE DOES NOT HAVE SPECIAL CHARACTERS!**
 
 If you want to edit an already existing level, click on the item with no icon on the left that shows the id of the level.
 
