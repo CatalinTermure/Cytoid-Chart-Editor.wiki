@@ -10,7 +10,7 @@ In the center of the screen, as a grid, you will see the play area. ALL of the n
 In the top right corner we have the beat divisor slider. This controls the amount of horizontal lines, which will always be 1 above the value of the divisor slider. i.e. if the divisor slider is at 1/8(the default), there will be 9 horizontal lines.
 
 ### Adding and moving notes
-On either side of the play area, you will find 8 buttons that let you add or move notes. Their functionality is as follows, from top to bottom and left to right:
+On either side of the play area, you will find 8 buttons along with a scroll view that let you add, move notes or change other options. Their functionality is as follows, from top to bottom and left to right:
 * Adding Click notes.
 * Adding Hold notes. The default hold time will be equal to the page size divided by the beat divisor.
 * Adding Long hold notes. The default hold time will be equal to the page size divided by the beat divisor.
@@ -19,12 +19,13 @@ On either side of the play area, you will find 8 buttons that let you add or mov
 * Adding Flick notes.
 * Moving notes. While this is selected, you can move notes by dragging them. If you drag them on the left or right of the screen, outside the play field, they will be deleted.
 * Adding scanline/BPM notes. These notes are used to change the tempo(BPM) of the chart to match the song. Simply add this and fill in the second row with the BPM of the song. The first row is for the music offset, this only works on the first scanline note of the song and sets the music_offset property of the chart to the specified value. By default, every chart starts with a scanline of 120bpm.
+* Changing the offset of the editor. This does not affect music_offset. If the notes are ahead of the music, increase the offset and vice-versa.
 
 ### Navigation buttons
 On the top left, there are 3 buttons for navigating between screen in the editor. Their functionality is as follows, from left to right:
 * Navigating to the Chart Select screen. This will allow you to select existing levels and charts, while also allowing you to create levels from music files and create charts to existing levels. More on this in its specific wiki page.
-* Navigating to the Level Options screen. This will allow you to edit most level properties from the level.json. Notably missing are the background and music preview properties, as they are defaulted to "background.jpg" and "preview.mp3", respectively. It is encouraged that you change these values to suit your level accordingly. Also, from here you can navigate to the Chart Options screen, which will allow you to edit the name, type and difficulty of the chart.
-* Navigating to the Editor Settings screen. This allows you to edit the hitsound volume, which will be saved even upon exiting the editor.
+* Navigating to the Level Options screen. This will allow you to edit most level properties of the the level.json. Also, from here you can navigate to the Chart Options screen, which will allow you to edit the name, type, difficulty and file name(the name of the actual chart file when saving, this should be unique in your level) of the chart.
+* Navigating to the Editor Settings screen. This allows you to edit the hitsound volume, the amount of vertical grid bars the play area snaps to, the size of the notes(editor only, does not change the actual size parameter of charts/notes), if you want a more precise offset calibration(in increments of 1ms rather than 5), if you want hitsounds to play on the end of hold and if you want to show notes that are approaching while the chart is not playing, which will all be saved even upon exiting the editor.
 
 On top of this, in the top center of the screen there is the Save Chart button, which will save your progress to the chart file.
 
