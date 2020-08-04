@@ -1,7 +1,7 @@
 When you first open the app you will be greeted by the main screen. This is where the chart editing will happen.
 
 # UI Overview
-https://imgur.com/6PYNCBp
+![Main Screen](https://i.imgur.com/MespKhf.png)
 
 ### The play area
 In the center of the screen, as a grid, you will see the play area. ALL of the notes will be snapped to the intersections of the grid lines to assure proper timing. If you find yourself needing to place notes outside the grid, you probably have the wrong BPM.
