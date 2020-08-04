@@ -1,6 +1,6 @@
 # Selecting charts
 
-https://imgur.com/lDlpgky
+![File Select Screen](https://i.imgur.com/YrTKcQf.png)
 
 ### The Editor folder
 By default, the editor folder will be in your device's appdata folder, it's up to you to navigate to whichever folder you want to use for the editor and once you do, press the "Set current folder as editor folder" button, this will save it as the default even upon exiting the app.
