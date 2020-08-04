@@ -19,7 +19,10 @@ On either side of the play area, you will find 8 buttons along with a scroll vie
 * Adding Flick notes.
 * Moving notes. While this is selected, you can move notes by dragging them. If you drag them on the left or right of the screen, outside the play field, they will be deleted.
 * Adding scanline/BPM notes. These notes are used to change the tempo(BPM) of the chart to match the song. Simply add this and fill in the second row with the BPM of the song. The first row is for the music offset, this only works on the first scanline note of the song and sets the music_offset property of the chart to the specified value. By default, every chart starts with a scanline of 120bpm.
-* Changing the offset of the editor. This does not affect music_offset. If the notes are ahead of the music, increase the offset and vice-versa.
+* The other options scroll view, which includes:
+  * Changing the offset of the editor. This does not affect music_offset. If the notes are ahead of the music, increase the offset and vice-versa.
+  * Changing playback speed. There are 3 valid playback speeds you can cycle through: 50%, 75%, 100%. This does not affect the final chart, it's sole purpose is to be able to listen more closely to the rhythm.
+  * Sweep toggle. This changes the scanline direction of the page, clicking on Up/Down toggles it to the other direction.
 
 ### Navigation buttons
 On the top left, there are 3 buttons for navigating between screen in the editor. Their functionality is as follows, from left to right:
