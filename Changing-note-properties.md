@@ -1,0 +1,1 @@
+When you highlight a note, at the bottom right, in the "Other Options ScrollView", two text inputs will appear(one for note X position and one for note AR). By filling them in you can change these properties of the selected notes.
