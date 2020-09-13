@@ -14,6 +14,9 @@ Officially supported music file formats are: .mp3, .ogg and .wav.
 
 If you want to edit an already existing level, click on the item with no icon on the left that shows the id of the level.
 
+### Unpacking .cytoidlevel files
+Any .cytoidlevel file will appear in the level list, clicking on it will unpack it to a directory that has the same name as it and is on the same level as it. For example, let's say you have a file "charter.songname.cytoidlevel", it will extract the level in a folder called "charter.songname".
+
 ### Loading and creating charts
 After selecting a level, all the charts of the level will be loaded in the charts section, including an option to create a new chart, simply select whichever you wish and press OK. This will take some time(~2-5 seconds depending on the music file length) as the music is loaded and decompressed into memory.
 
