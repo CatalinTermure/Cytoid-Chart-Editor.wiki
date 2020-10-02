@@ -10,7 +10,7 @@ Once you press the "Set current folder as editor folder" button, all the music f
 
 If you want to create a level from an already existing music file, press on the item with a music icon on the left and it will create the level in memory, **it will not create the level file unless you edit the level options**. **MAKE SURE THE MUSIC FILE DOES NOT HAVE SPECIAL CHARACTERS(ONLY LETTERS AND NUMBERS)!**
 
-Officially supported music file formats are: .mp3, .ogg and .wav.
+Officially supported music file formats are: .mp3(not supported on PC), .ogg and .wav.
 
 If you want to edit an already existing level, click on the item with no icon on the left that shows the id of the level.
 
