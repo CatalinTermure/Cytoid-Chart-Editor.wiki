@@ -1,0 +1,1 @@
+To change the default hitsound, add an audio file named "Hitsound.wav"(only WAV hitsounds are supported) to the app data folder(on Android it is in Android/data/com.Chovvy.CytoidEditor/files, on Windows it is LocalLow/Chovvy/CytoidEditor, on iOS it is the folder in the Files app, right where the data.txt file is).
