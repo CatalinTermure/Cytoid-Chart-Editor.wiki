@@ -10,19 +10,18 @@ In the center of the screen, as a grid, you will see the play area. ALL of the n
 In the top right corner we have the beat divisor slider. This controls the amount of horizontal lines, which will always be 1 above the value of the divisor slider. i.e. if the divisor slider is at 1/8(the default), there will be 9 horizontal lines.
 
 ### Adding and moving notes
-On either side of the play area, you will find 8 buttons along with a scroll view that let you add, move notes or change other options. Their functionality is as follows, from top to bottom and left to right:
+On either side of the play area, you will find 5 buttons along with a scroll view that let you add, move notes or change other options. Their functionality is as follows, from top to bottom and left to right:
 * Adding Click notes.
-* Adding Hold notes. The default hold time will be equal to the page size divided by the beat divisor.
-* Adding Long hold notes. The default hold time will be equal to the page size divided by the beat divisor.
-* Adding Drag head notes or Drag childs, if there is already a Drag note or child selected, it will create a child that links to the highlighted note. Drag childs cannot be added before their parents.
-* Adding CDrag head notes or CDrag childs, if there is already a CDrag note or child selected, it will create a child that links to the highlighted note. CDrag childs cannot be added before their parents.
+* Adding Hold notes. The default hold time will be equal to the page size divided by the beat divisor. This button cycles between Hold notes and Long Hold notes.
+* Adding Drag notes, if there is already a Drag note or child selected, it will create a child that links to the highlighted note. Drag childs cannot be added before their parents. This button cycles between Drag Notes and Click Drag Notes
 * Adding Flick notes.
-* Moving notes. While this is selected, you can move notes by dragging them. If you drag them on the left or right of the screen, outside the play field, they will be deleted.
 * Adding scanline/BPM notes. These notes are used to change the tempo(BPM) of the chart to match the song. Simply add this and fill in the second row with the BPM of the song. The first row is for the music offset, this only works on the first scanline note of the song and sets the music_offset property of the chart to the specified value. By default, every chart starts with a scanline of 120bpm.
+* Moving notes. While this is selected, you can move notes by dragging them. If you drag them on the left or right of the screen, outside the play field, they will be deleted.
 * The other options scroll view, which includes:
   * Changing the offset of the editor. This does not affect music_offset. If the notes are ahead of the music, increase the offset and vice-versa.
   * Changing playback speed. There are 3 valid playback speeds you can cycle through: 50%, 75%, 100%. This does not affect the final chart, it's sole purpose is to be able to listen more closely to the rhythm.
   * Sweep toggle. This changes the scanline direction of the page, clicking on Up/Down toggles it to the other direction.
+  * Copying, pasting and mirroring patterns by selecting the notes to be copied/mirrored. Mirroring mirrors the x position of the selected notes with respect to the center of the chart.
 
 ### Navigation buttons
 On the top left, there are 3 buttons for navigating between screen in the editor. Their functionality is as follows, from left to right:
