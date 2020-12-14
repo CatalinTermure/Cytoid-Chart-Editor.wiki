@@ -36,6 +36,6 @@ PlayPause:None+Space
 Save:LeftControl+S
 Delete:None+Delete
 Flip:LeftControl+F
-IncreasePlaybackSpeed:Νοne+Equals
+IncreasePlaybackSpeed:None+Equals
 DecreasePlaybackSpeed:None+Minus
 ```
