@@ -8,7 +8,7 @@ Head over to the [Chart Select screen](https://github.com/CatalinTermure/Cytoid-
 In the center of the screen, as a grid, you will see the play area. ALL of the notes will be snapped to the intersections of the grid lines to assure proper timing. If you find yourself needing to place notes outside the grid, you probably have the wrong BPM.
 
 ### The beat divisor slider
-In the top right corner we have the beat divisor slider. This controls the amount of horizontal lines, which will always be 1 above the value of the divisor slider. i.e. if the divisor slider is at 1/8(the default), there will be 9 horizontal lines. By pressing the divisor number, you can input any divisor up to 32.
+In the top right corner we have the beat divisor slider. This controls the amount of horizontal lines, which will always be 1 above the value of the divisor slider. i.e. if the divisor slider is at 1/8(the default), there will be 9 horizontal lines. By pressing the divisor number, you can input any divisor up to 64.
 
 ### Adding and moving notes
 On either side of the play area, you will find 5 buttons along with a scroll view that let you add, move notes or change other options. Their functionality is as follows, from top to bottom and left to right:
