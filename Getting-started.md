@@ -23,6 +23,7 @@ On either side of the play area, you will find 5 buttons along with a scroll vie
   * Changing playback speed. There are 3 valid playback speeds you can cycle through: 50%, 75%, 100%. This does not affect the final chart, it's sole purpose is to be able to listen more closely to the rhythm.
   * Sweep toggle. This changes the scanline direction of the page, clicking on Up/Down toggles it to the other direction.
   * Copying, pasting and mirroring patterns by selecting the notes to be copied/mirrored. Mirroring mirrors the x position of the selected notes with respect to the center of the chart.
+  * Dragify selection button. This transforms a selection of notes into a drag chain. If all the notes are already drags, they will be transformed into c-drags, along with all of the remaining drag notes in the chain. If all the notes are c-drags, they will be transformed into click notes.
 
 ### Navigation buttons
 On the top left, there are 3 buttons for navigating between screen in the editor. Their functionality is as follows, from left to right:
