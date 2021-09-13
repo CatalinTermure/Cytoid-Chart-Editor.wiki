@@ -18,5 +18,5 @@ Then a menu will pop up where you will have to fill in the level metadata.
 
 ## New level popup
 
-![New level popup 1](https://imgur.com/hb8hVvP)
-![New level popup 2](https://imgur.com/nLwUhCV)
+![New level popup 1](https://i.imgur.com/hb8hVvP.png)
+![New level popup 2](https://i.imgur.com/nLwUhCV.png)
