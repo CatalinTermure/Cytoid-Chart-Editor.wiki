@@ -1,5 +1,4 @@
-When you first open the app you will be greeted by the main screen. This is where the chart editing will happen.
-Head over to the [Chart Select screen](https://github.com/CatalinTermure/Cytoid-Chart-Editor/wiki/The-Chart-Select-screen) to load a chart.
+When you open a chart you will be greeted by the main screen. This is where the chart editing will happen.
 
 # UI Overview
 ![Main Screen](https://i.imgur.com/FZ13CRu.png)
